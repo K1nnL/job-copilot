@@ -1,0 +1,16 @@
+# local config & personal data — never commit
+config.json
+data/
+*.log
+.env
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.venv*/
+.idea/
+.vscode/

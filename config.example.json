@@ -1,0 +1,60 @@
+{
+  "browser": {
+    "debug_port": 9222
+  },
+  "site": {
+    "base_url": "https://www.zhipin.com",
+    "city_code": "101280600",
+    "job_list_path": "/web/geek/job",
+    "job_detail_path": "/job_detail/",
+    "chat_path": "/web/geek/chat",
+    "list_api": "/wapi/zpgeek/search/joblist.json",
+    "friend_api": "/wapi/zprelation/friend/getGeekFriendList.json",
+    "userinfo_api": "/wapi/zpuser/wap/getUserInfo.json"
+  },
+  "search": {
+    "queries": ["用户增长", "产品运营"],
+    "pages": [1, 2],
+    "max_apply": 8,
+    "interval_seconds": [25, 40],
+    "interval_every": 5,
+    "interval_rest_seconds": [45, 70],
+    "page_settle_seconds": 7,
+    "detail_settle_seconds": 2.8,
+    "navigation": "location"
+  },
+  "salary": {
+    "min_k": 12
+  },
+  "freshness": {
+    "max_active_days": 3,
+    "allow_online": true
+  },
+  "dedupe": {
+    "max_per_company": 2
+  },
+  "title_include": ["运营", "增长", "会员", "用户", "内容", "商业化", "品牌", "私域", "社群", "活动"],
+  "title_exclude": ["销售", "电销", "客服", "实习", "兼职", "主播", "直播", "场控", "管培", "应届", "校招", "教师", "老师"],
+  "outsource": {
+    "keywords": ["外包", "派遣", "驻场", "外服", "人力", "猎头", "人才服务", "人力资源", "劳务", "代招", "RPO", "BPO"],
+    "firms": []
+  },
+  "industry_blacklist": {
+    "_comment": "Personal preference, not a universal rule. Keep lists empty or edit to your own taste. Checked against company name only (both list card and detail page), never against job title.",
+    "ecommerce": [],
+    "finance": [],
+    "big_firms": []
+  },
+  "resume": {
+    "picker_match": "6年",
+    "resume_confirm_keywords": ["附件简历"]
+  },
+  "reply": {
+    "my_self_id": 0,
+    "reject_keywords": [
+      "不太合适", "不匹配", "不完全匹配", "人才库", "祝您", "祝早日", "感谢您的关注",
+      "感谢您的应聘", "遗憾", "不能与您共事", "再合作", "抱歉", "不相符", "不适合", "不满足"
+    ],
+    "junk_keywords": ["主播", "骑手", "配送", "送餐", "家政", "保洁", "保安", "分拣", "普工", "销售", "电话", "地推", "外卖", "快递", "仓库", "司机", "导购", "店员"]
+  }
+}

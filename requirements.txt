@@ -1,0 +1,3 @@
+# Only one hard dependency: a WebSocket client for the Chrome DevTools Protocol.
+# No Selenium, no Playwright, no browser download.
+websocket-client>=1.7
